@@ -1,7 +1,7 @@
 # VP test runner
 ![Static Badge](https://img.shields.io/badge/vscode-%5E1.83.0-blue) ![Static Badge](https://img.shields.io/badge/License-MIT-blue) ![Static Badge](https://img.shields.io/badge/l10n-zh--cn_en--us-green)
 
-English | [简体中文](./README.ZH-CN.md)
+English | [简体中文](./简体中文)
 
 ## An internal tool of running visualparity test
 
