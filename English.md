@@ -1,16 +1,17 @@
 # VP test runner
 ![Static Badge](https://img.shields.io/badge/vscode-%5E1.83.0-blue) ![Static Badge](https://img.shields.io/badge/License-MIT-blue) ![Static Badge](https://img.shields.io/badge/l10n-zh--cn_en--us-green)
 
-English | [简体中文](./简体中文)
+English | [简体中文](https://github.com/a1245582339/vp-test-runner-doc/wiki/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)
 
 ## An internal tool of running visualparity test
 
 ## Features
-
 1. CodeLens of run VP test of spec and single case with int env and online(support buildNumber) env.
 2. Run VP test in right click menu with int env and online(support buildNumber) env.
 3. Add spec file to VP test template and create spec file from added template.
 4. Batch adding flight, localStorage and sessionStorage.
+5. Check the requests that haven't been intercepted on hovering the `Interceotions`. 
+6. Decoration before the **spec**, **test case** and **step** for test result. 
 
 ### CodeLens
 
@@ -43,19 +44,6 @@ After click the ***Run Online***, there will show an input.
 ![p2](https://cdn.statically.io/gh/a1245582339/image-hosting@master/20231006185635.4z2cu5cw9v40.webp)
 
 You can input your buildNumber into this input. If you want to use online build, please leave the input box blank and click the Enter button directly.
-
-#### For test case
-
-The features are same with for spec. But because the vp test dose not provide us the ability to run single test, I added this ability by creating a temporary file. So after you run a single case, some temporary files like ```__temp__xxx.spec.json``` and ```__temp__xxx.metadata.json``` will appear in your folder.
-
-You can remove them before git commit or add this 2 line in ```.gitignore``` file of your group.
-
-```git
-_temp_**.spec.json
-_temp_**.metadata.json
-```
-
-**These two commands are only applicable to the debugging VP test phase. If you have many test cases in a single spec file, which results in a long debugging time for a single case, these two commands can reduce your debugging time, but please do not use its baseline.**
 
 ### Right-click menu
 
@@ -117,3 +105,32 @@ Considering that deleting a template is a low-frequency operation, I did not set
 ### Add Key by right-click menu
 This tool supports 3 fields contains: **Flight**, **LocalStorage** and **SessionStorage**. But it does not support deleting fields, you can delete any fields by **find-and-replace**
 ![add key](https://cdn.statically.io/gh/a1245582339/picx-images-hosting@master/add-key-en.5o8f7iwzllo0.webp)
+
+### Interceptions hoverable
+This feature is for checking the requests interceptions situation easier.
+
+
+Sometimes, it is very difficult to find requests that have not been intercepted. So I add a hoverable icon before the `Interceptions` to show these requests.
+
+
+*These requests are only include XHR requests. If you want to check others, you can use the debug feature and find them in `Network`*
+
+
+![interception](https://cdn.statically.io/gh/a1245582339/image-hosting@master/interception-en.4ivjpiv1cbw.webp)
+
+### Decoration in spec.json file
+
+**If this feature has a significant impact on your VScode performance, you can close this feature by add this config into your `settings.json` file**
+```json
+"vp.enableDecoration": false
+```
+
+#### Show the VP result status before the spec/case/step
+![status](https://cdn.statically.io/gh/a1245582339/picx-images-hosting@master/decoration_en.5j3ycs2mgo.webp)
+#### Fast accept the baseline and open the report.
+![fast link](https://cdn.statically.io/gh/a1245582339/picx-images-hosting@master/hover-spec-en.1zi0myzwos.webp)
+#### Fast check diff on hovering the step.
+![hover step1](https://cdn.statically.io/gh/a1245582339/picx-images-hosting@master/hover-step-en.pf3gnhxdt.webp)
+#### Fast check diff on hovering the step.
+![hover step2](https://cdn.statically.io/gh/a1245582339/picx-images-hosting@master/step-diff-en.3uulflccas.webp)
+
