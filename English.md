@@ -129,8 +129,7 @@ Sometimes, it is very difficult to find requests that have not been intercepted.
 ![status](https://cdn.statically.io/gh/a1245582339/picx-images-hosting@master/decoration_en.5j3ycs2mgo.webp)
 #### Fast accept the baseline and open the report.
 ![fast link](https://cdn.statically.io/gh/a1245582339/picx-images-hosting@master/hover-spec-en.1zi0myzwos.webp)
-#### Fast check diff on hovering the step.
+#### Fast check diff and error message on hovering the step.
 ![hover step1](https://cdn.statically.io/gh/a1245582339/picx-images-hosting@master/hover-step-en.pf3gnhxdt.webp)
-#### Fast check diff on hovering the step.
 ![hover step2](https://cdn.statically.io/gh/a1245582339/picx-images-hosting@master/step-diff-en.3uulflccas.webp)
 
