@@ -4,7 +4,12 @@
 English | [简体中文](https://github.com/a1245582339/vp-test-runner-doc/wiki/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)
 
 ## An internal tool of running visualparity test
+## Config
 
+|  Key   | Type  |  Example   | Default  | Comment
+|  ----  | ----  | ----  | ----  | ---
+| "vp.enableDecoration"  | null \| `boolean` | true | true | Whether enable the decoration or not
+| "vp.debugMode"  | null \| `debug` \| `ui` | `ui` | `debug` | Debug mode
 ## Features
 1. CodeLens of run VP test of spec and single case with int env and online(support buildNumber) env.
 2. Run VP test in right click menu with int env and online(support buildNumber) env.
